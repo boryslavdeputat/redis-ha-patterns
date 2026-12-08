@@ -7,6 +7,10 @@
 
 High-availability patterns for **Redis** and **Amazon ElastiCache**: replication, cluster mode, failover, cache stampede, key design.
 
+## 2027 update
+
+Redis now sits in the inference path: vector search for retrieval, a semantic cache in front of paid LLM calls, and the online feature store read on every request. The 2027 update covers index and memory design for vectors, semantic cache invalidation and cost math, feature store key patterns, and the HA trade-offs when a cache miss means a paid model call. See [docs/2027-update.md](docs/2027-update.md).
+
 ## Contents
 
 - `docs/TOPOLOGIES.md` - standalone, replica, cluster mode
